@@ -13,6 +13,11 @@ touching real servers.
   Maven, Docker, kubectl, Ansible) on Ubuntu/Debian.
 - `Makefile` — short commands for the daily local workflow.
 
+## Prerequisites
+
+- Ubuntu or Debian (the script checks before installing anything)
+- Sudo access for the install step
+
 ## How it works
 
 1. Run `./setup.sh --check` to see what is already installed.
@@ -22,11 +27,6 @@ touching real servers.
 The script is idempotent: running it twice changes nothing the second
 time. Versions are printed at the end so a broken install is visible
 immediately, not during a build.
-
-## Prerequisites
-
-- Ubuntu or Debian (the script checks before installing anything)
-- Sudo access for the install step
 
 ## What I learned
 
